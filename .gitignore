@@ -1,7 +1,7 @@
-# Frontend
-frontend/node_modules/
-frontend/dist/
-frontend/.vite/
+# Frontend (at root)
+node_modules/
+dist/
+.vite/
 
 # Backend
 sbrender12/target/
@@ -23,3 +23,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Temp files
+.gitignore_frontend
